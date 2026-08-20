@@ -1,0 +1,12 @@
+{
+  "name": "src-whitehat-flow",
+  "version": "1.0.0",
+  "description": "SRC 合规白帽漏洞挖掘全流程：被动侦察、只读验证、防幻觉判定、CVSS 定级、报告撰写。全程 Safe Harbor 授权、只读非破坏、经平台上报。",
+  "author": {
+    "name": "akaDJL",
+    "url": "https://github.com/akaDJL"
+  },
+  "license": "MIT",
+  "keywords": ["src", "whitehat", "security", "bugbounty", "漏洞挖掘", "白帽", "合规"],
+  "skills": ["./skills/src-whitehat-flow"]
+}
