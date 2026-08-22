@@ -1,7 +1,7 @@
 {
   "name": "src-whitehat-flow",
-  "version": "1.0.0",
-  "description": "SRC 合规白帽漏洞挖掘全流程：被动侦察、只读验证、防幻觉判定、CVSS 定级、报告撰写。全程 Safe Harbor 授权、只读非破坏、经平台上报。",
+  "version": "2.0.0",
+  "description": "SRC 合规白帽漏洞挖掘全流程：被动侦察→白盒审计→授权验证→只读验证→防幻觉判定→CVSS 定级→报告上报。含 GitHub 合规工具清单（Vulnhuntr/Semgrep/CodeQL/Bandit/ZAP/MobSF/Amass，含越界工具黑名单）与 7 阶段工作流命令。全程 Safe Harbor 授权、只读非破坏、经平台上报。",
   "author": {
     "name": "akaDJL",
     "url": "https://github.com/akaDJL"
